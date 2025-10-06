@@ -1,0 +1,129 @@
+.App {
+  text-align: center;
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  color: white;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+.status {
+  margin-bottom: 30px;
+  font-size: 18px;
+}
+
+.connected {
+  color: #4CAF50;
+  font-weight: bold;
+}
+
+.disconnected {
+  color: #f44336;
+  font-weight: bold;
+}
+
+.controls {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 30px;
+  width: 100%;
+  max-width: 500px;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 5px;
+}
+
+.input-group label {
+  font-size: 14px;
+  color: #ccc;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #555;
+  border-radius: 4px;
+  background-color: #1a1a1a;
+  color: white;
+}
+
+button {
+  padding: 12px 20px;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 4px;
+  background-color: #61dafb;
+  color: #282c34;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+button:hover:not(:disabled) {
+  background-color: #4fa8c5;
+}
+
+button:disabled {
+  background-color: #555;
+  color: #888;
+  cursor: not-allowed;
+}
+
+.messages {
+  width: 100%;
+  max-width: 800px;
+}
+
+.messages h2 {
+  margin-bottom: 15px;
+}
+
+.messages-list {
+  background-color: #1a1a1a;
+  border: 1px solid #555;
+  border-radius: 4px;
+  padding: 15px;
+  max-height: 400px;
+  overflow-y: auto;
+  text-align: left;
+}
+
+.message {
+  display: grid;
+  grid-template-columns: 100px 150px 1fr;
+  gap: 10px;
+  padding: 10px;
+  margin-bottom: 10px;
+  background-color: #282c34;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.message .timestamp {
+  color: #888;
+}
+
+.message .topic {
+  color: #61dafb;
+  font-weight: bold;
+}
+
+.message .payload {
+  color: #4CAF50;
+  word-break: break-all;
+}
